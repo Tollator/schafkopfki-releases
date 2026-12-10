@@ -1,6 +1,6 @@
 # Datenschutzerklärung (Privacy Policy) — SchafkopfKI
 
-**Stand:** 2026-12-06  
+**Stand:** 2026-12-10  
 **App:** `SchafkopfKI` (`schafkopfki`)  
 **Android Package-ID:** `dev.tollator.schafkopfki`  
 **Öffentliche URL:** `https://github.com/Tollator/schafkopfki-releases/blob/main/PRIVACY.md`
@@ -16,8 +16,8 @@
 ## 2. Grundsatz: 100 % Offline · Kein Tracking · Keine Werbung
 **SchafkopfKI** verarbeitet alle Spieldaten ausschließlich lokal auf deinem Gerät (Privacy by Default):
 - **Keine Nutzerkonten, keine Registrierung, keine Werbung, keine Analyse- oder Tracking-SDKs.**
-- **Lokale KI-Inferenz (ONNX Runtime Mobile):** Alle Spielzüge, Wahrscheinlichkeitsanalysen und Lernmodus-Begründungen werden 100 % offline auf deinem Smartphone berechnet (`schafkopf_v1.onnx`).
-- **Lokale Einstellungen & Geld-Counter:** Regel-Einstellungen, Cent-Tarife sowie die Session- und Gesamt-Bilanz (rein virtuelles Spielgeld) werden ausschließlich lokal im privaten App-Speicher (`AndroidX DataStore`) gespeichert und verlassen niemals dein Gerät.
+- **Lokale KI-Inferenz (ONNX Runtime Mobile):** Alle Spielzüge, Wahrscheinlichkeitsanalysen und Lernmodus-Begründungen werden 100 % offline auf deinem Smartphone berechnet (`schafkopf_v2.onnx`).
+- **Lokale Einstellungen & Geld-Counter:** Regel-Einstellungen, Spielarten-Auswahl, Cent-Tarife sowie die Session- und Gesamt-Bilanz (rein virtuelles Spielgeld) werden ausschließlich lokal im privaten App-Speicher (`AndroidX DataStore`) gespeichert und verlassen niemals dein Gerät.
 
 ---
 
